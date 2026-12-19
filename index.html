@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Only Us ♥️</title>
+<style>
+:root{--b1:#fff0e6;--b2:#ffd9e6;--b3:#fff6df;--g:rgba(255,255,255,.55);--gb:rgba(255,255,255,.85);--tx:#4a2b3a;--mt:#8c6a79;--ac:#e8557f;--ac2:#ff9a8b;--mine:linear-gradient(135deg,#e8557f,#ff9a8b);--sh:0 8px 30px rgba(200,80,120,.16)}
+[data-theme=dark]{--b1:#0e0816;--b2:#22103a;--b3:#0c1730;--g:rgba(42,26,66,.55);--gb:rgba(255,255,255,.13);--tx:#f3e8ff;--mt:#a898bf;--ac:#c77dff;--ac2:#7b5cff;--mine:linear-gradient(135deg,#7b5cff,#c77dff);--sh:0 8px 30px rgba(0,0,0,.45)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+.hide{display:none!important}
+body{font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:linear-gradient(135deg,var(--b1),var(--b2) 55%,var(--b3)) fixed;min-height:100dvh;overflow-x:hidden}
+body::before,body::after{content:"";position:fixed;width:50vmax;height:50vmax;border-radius:50%;filter:blur(90px);opacity:.4;z-index:-1;background:var(--ac)}
+body::before{top:-20vmax;left:-15vmax}body::after{bottom:-25vmax;right:-20vmax;background:var(--ac2)}
+button,input,textarea{font:inherit;color:inherit}
+.g{background:var(--g);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--gb);border-radius:20px;box-shadow:var(--sh)}
+input,textarea{width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--gb);background:var(--g);outline:0;resize:none}
+input:focus,textarea:focus{border-color:var(--ac)}
+.btn{border:0;border-radius:14px;padding:12px 16px;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;font-weight:600;cursor:pointer;flex:1}
+.btn.s{background:var(--g);color:var(--tx);border:1px solid var(--gb)}
+.ic{background:none;border:0;font-size:20px;cursor:pointer;padding:6px}
+.fl{display:flex;align-items:center;gap:2px;filter:grayscale(1);opacity:.5}.fl b{font-size:14px}
+.fl.on{filter:none;opacity:1}.fl.on b{color:#ff7a18}.fl.wait{animation:wait 1.6s infinite}@keyframes wait{50%{transform:scale(1.15);opacity:.6}}
+#rl{display:flex;flex-direction:column;gap:6px}.rr{display:flex;align-items:center;gap:10px;justify-content:flex-start;width:100%;flex:none}.rr .av{width:30px;height:30px;font-size:16px}
+.mt{color:var(--mt)}.row{display:flex;gap:10px;align-items:center}.c{text-align:center}
+.wrap{min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:16px}
+.box{width:100%;max-width:420px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.box h1{font-size:28px}.hint{background:#fff3cd;color:#7a5b00;border-radius:12px;padding:10px 12px;font-size:13px}
+.err{color:#d6335f;min-height:18px;font-size:13px}
+.av{width:40px;height:40px;border-radius:50%;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;background:var(--g);font-size:22px;flex:none}
+.av img{width:100%;height:100%;object-fit:cover}.av.big{width:56px;height:56px;font-size:30px}
+.ems{display:flex;flex-wrap:wrap;gap:6px}.ems button{font-size:22px;background:var(--g);border:1px solid var(--gb);border-radius:12px;padding:4px 8px;cursor:pointer}
+#app{display:flex;flex-direction:column;height:100dvh;max-width:640px;margin:0 auto}
+header{display:flex;align-items:center;gap:6px;padding:calc(env(safe-area-inset-top,0px) + 8px) 14px 6px}
+header b{font-size:17px;white-space:nowrap}#st{font-size:12px;display:flex;align-items:center;gap:5px;margin-left:6px}
+.dot{width:8px;height:8px;border-radius:50%;background:#e0445a}.dot.on{background:#34c759}
+.v{flex:1;overflow:auto;padding:4px 12px 14px}#vc{display:flex;flex-direction:column;overflow:hidden}
+nav{display:flex;margin:6px 12px calc(env(safe-area-inset-bottom,0px) + 10px);padding:4px}
+nav button{flex:1;background:none;border:0;padding:11px 4px;border-radius:16px;cursor:pointer;position:relative;color:var(--mt)}
+nav button.on{background:var(--mine);color:#fff;font-weight:600}
+#ub{position:absolute;top:2px;right:10px;background:#e0445a;color:#fff;border-radius:9px;font-size:11px;font-style:normal;padding:0 6px}#ub:empty{display:none}
+.sb{display:flex;gap:12px;overflow-x:auto;padding:6px 2px 12px}.sc{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;cursor:pointer;flex:none;width:64px}
+.sc span:last-child{max-width:64px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ring{width:62px;height:62px;border-radius:50%;padding:3px;background:var(--mine);display:flex;align-items:center;justify-content:center}
+.ring .av{width:100%;height:100%;border:2px solid var(--b1)}.ring.sn{background:var(--gb)}
+.ring.add{background:var(--g);border:2px dashed var(--ac);font-size:26px;color:var(--ac)}
+.card{margin-bottom:14px;overflow:hidden}.ph{display:flex;align-items:center;gap:10px;padding:10px 12px}.ph time{margin-left:auto;font-size:12px;color:var(--mt)}
+.pi{width:100%;display:block;max-height:480px;object-fit:cover}.cap{padding:10px 14px 0}
+.act{display:flex;gap:16px;padding:8px 14px;color:var(--mt)}.lk{background:none;border:0;cursor:pointer;font-size:16px;display:flex;gap:5px;align-items:center}
+.lk.on{color:var(--ac)}.pop{display:inline-block;animation:pop .45s}@keyframes pop{30%{transform:scale(1.7)}60%{transform:scale(.9)}}
+.cm{padding:0 14px;font-size:14px}.cm p{margin-bottom:3px}
+.cf{display:flex;gap:6px;padding:6px 10px 10px}.cf input{padding:8px 12px}.cf button{border:0;background:none;font-size:20px;color:var(--ac);cursor:pointer}
+#ms{flex:1;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:6px 2px}
+.mg{display:flex;gap:8px;align-items:flex-end;max-width:85%}.mg.me{align-self:flex-end;flex-direction:row-reverse}.mg .av{width:30px;height:30px;font-size:16px}
+.bb{background:var(--g);border:1px solid var(--gb);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:18px;padding:8px 12px;position:relative;word-break:break-word;min-width:60px}
+.me .bb{background:var(--mine);color:#fff;border:0}.bb small{display:block;font-size:11px;opacity:.7}.bb img{max-width:100%;border-radius:12px;margin:4px 0;display:block}
+.rc{display:flex;gap:4px;flex-wrap:wrap}.ch{background:var(--g);color:var(--tx);border-radius:10px;padding:0 6px;font-size:13px;margin-top:3px}
+.rp{display:flex;gap:4px;margin-top:4px}.rp button{background:var(--g);border:0;border-radius:10px;font-size:18px;padding:2px 6px;cursor:pointer}
+.cmp{display:flex;align-items:center;gap:4px;padding:4px 8px;margin-top:6px}.cmp input{border:0;background:none}
+#md,#sv{position:fixed;inset:0;z-index:50}#md{background:rgba(0,0,0,.4);display:flex;align-items:flex-end;justify-content:center;padding:12px}
+.mb{width:100%;max-width:460px;padding:18px;display:flex;flex-direction:column;gap:10px;max-height:90dvh;overflow:auto;background:var(--b1)}
+.code{font-size:30px;font-weight:800;text-align:center;letter-spacing:2px;padding:10px}
+.tcard{border-radius:16px;min-height:150px;display:flex}.tcard textarea{background:none;border:0;color:#fff;font-size:22px;font-weight:700;text-align:center;align-self:center}.tcard textarea::placeholder{color:#fff9}
+#sv{background:#000;display:flex;flex-direction:column;color:#fff}
+.sbar{display:flex;gap:4px;padding:calc(env(safe-area-inset-top,0px) + 10px) 10px 0}.sbar i{flex:1;height:3px;background:#fff5;border-radius:2px;overflow:hidden}
+.sbar b{display:block;height:100%;background:#fff;width:0}.sbar b.f{width:100%}.sbar b.a{animation:fill 5s linear forwards}@keyframes fill{to{width:100%}}
+.sh,.sr{position:relative;z-index:2}.sh{display:flex;align-items:center;gap:8px;padding:10px}.sh .ic{margin-left:auto;color:#fff}
+.sbody{flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden}.sbody img{max-width:100%;max-height:100%;object-fit:contain}
+.sbody p{font-size:26px;font-weight:700;text-align:center;padding:24px;text-shadow:0 2px 12px #0005;word-break:break-word}.sbody{padding:0}
+.sz{position:absolute;inset:100px 0 90px;display:flex;z-index:1}.sz i{flex:1}
+.sr{display:flex;justify-content:center;gap:12px;padding:12px 12px calc(env(safe-area-inset-bottom,0px) + 14px)}.sr button{font-size:28px;background:#ffffff26;border:0;border-radius:50%;width:54px;height:54px;cursor:pointer}
+#toast{position:fixed;left:50%;top:70px;transform:translateX(-50%);z-index:99;padding:10px 16px;font-size:14px;max-width:90%}
+</style>
+</head>
+<body>
+<div id="auth" class="wrap"><div class="g box">
+<h1>Only Us ♥️</h1><p class="mt">Приватное пространство для двоих</p>
+<div id="hint" class="hint hide"></div>
+<div id="rl" class="hide"></div>
+<div class="row"><div id="avp" class="av big">🙂</div><input id="nick" placeholder="Ваш ник" maxlength="20"></div>
+<div id="ems" class="ems"></div><button class="btn s" id="avph">📷 Своё фото</button>
+<input id="code" placeholder="Код комнаты (LOVE-4829)" maxlength="20" autocapitalize="characters">
+<input id="pin" type="password" placeholder="PIN комнаты (необязательно)" maxlength="30">
+<div id="err" class="err"></div>
+<div class="row"><button class="btn" id="bc">✨ Создать</button><button class="btn s" id="bj">Войти по коду</button><button class="ic" id="th0">🌓</button></div>
+</div></div>
+<div id="app" class="hide">
+<header><b>Only Us ♥️</b><span id="st" class="mt"></span><span style="flex:1"></span><button class="ic fl" id="fl">🔥<b id="fn"></b></button><button class="ic" id="th">🌓</button><button class="ic" id="sh">⋯</button></header>
+<section id="vf" class="v"><div id="sb" class="sb"></div><div id="fd"></div><p id="fe" class="mt c">Пока пусто. Опубликуйте первый пост ✨</p></section>
+<section id="vc" class="v hide"><div id="ms"></div><div class="cmp g"><button class="ic" id="cp">📷</button><input id="ci" placeholder="Сообщение…" maxlength="1000"><button class="ic" id="cs">➤</button></div></section>
+<nav class="g"><button id="nf" class="on">🏠 Лента</button><button id="np">➕ Пост</button><button id="nc">💬 Чат<i id="ub"></i></button></nav>
+</div>
+<div id="md" class="hide"></div><div id="sv" class="hide"></div>
+
+<script type="module">
+// ============ CONFIG ============
+const CONFIG = {
+  databaseURL: "https://secret-53230-default-rtdb.europe-west1.firebasedatabase.app"
+};
+// ================================
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"'`]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','`':'&#96;'}[c]));
+const okImg=s=>typeof s==='string'&&s.startsWith('data:image/jpeg;base64,')?s:'';
+const avh=a=>okImg(a)?`<img src="${okImg(a)}" alt="">`:esc(a||'🙂');
+const EM=['😀','😍','🥰','😎','🦊','🐱','🐼','🦄','🌸','🔥','🌙','🍓'],RE=['❤️','🔥','😂','🥺'];
+const GR=['linear-gradient(135deg,#ff9a9e,#fad0c4)','linear-gradient(135deg,#a18cd1,#fbc2eb)','linear-gradient(135deg,#f6d365,#fda085)','linear-gradient(135deg,#667eea,#764ba2)','linear-gradient(135deg,#43e97b,#38f9d7)'];
+const ago=t=>{const d=(Date.now()-t)/1e3;return d<60?'только что':d<3600?Math.floor(d/60)+' мин':d<86400?Math.floor(d/3600)+' ч':new Date(t).toLocaleDateString('ru')};
+const hm=t=>new Date(t).toLocaleTimeString('ru',{hour:'2-digit',minute:'2-digit'});
+const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+const TO=p=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r({message:'нет соединения'}),10000))]);
+let db,F,room,me,tab='feed',unread=0,t0=Date.now(),av='🙂',conn=0,pn=0,likes={},coms={},stories={},VG=[],vg=0,vs=0,tm;const mr={};
+const seen=new Set(JSON.parse(localStorage.srSeen||'[]'));
+
+// theme
+const setTh=t=>{document.documentElement.dataset.theme=t;localStorage.srTh=t};
+setTh(localStorage.srTh||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+$('#th').onclick=$('#th0').onclick=()=>setTh(document.documentElement.dataset.theme=='dark'?'light':'dark');
+const toast=m=>{$('#toast')?.remove();const d=document.createElement('div');d.id='toast';d.className='g';d.textContent=m;document.body.append(d);setTimeout(()=>d.remove(),3500)};
+const hint=m=>{$('#hint').textContent='⚠️ '+m;$('#hint').classList.remove('hide')};
+
+// firebase (WebSocket, official ESM SDK)
+const ready=(async()=>{
+  const u=CONFIG.databaseURL;
+  if(u.includes('ТВОЙ-ПРОЕКТ')||!/^https:\/\/[\w-]+\.(?:[\w-]+\.)?(firebasedatabase\.app|firebaseio\.com)\/?$/i.test(u))
+    throw 'Вставьте свою ссылку databaseURL в блок CONFIG вверху скрипта (index.html).';
+  const B='https://www.gstatic.com/firebasejs/10.12.2/';
+  try{const [a,d]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-database.js')]);F=d;db=d.getDatabase(a.initializeApp({databaseURL:u}))}
+  catch(e){throw 'Не удалось загрузить Firebase SDK. Проверьте интернет.'}
+})();
+ready.catch(e=>hint(e));
+
+// compress image via canvas
+const comp=(f,max,kb)=>new Promise((res,rej)=>{const im=new Image,u=URL.createObjectURL(f);im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height));let w=Math.round(im.width*k),h=Math.round(im.height*k),q=.85,o,c=document.createElement('canvas');
+  for(let i=0;i<10;i++){c.width=w;c.height=h;c.getContext('2d').drawImage(im,0,0,w,h);o=c.toDataURL('image/jpeg',q);if(o.length*.75<kb*1024)break;if(q>.5)q-=.1;else{w=Math.round(w*.8);h=Math.round(h*.8)}}
+  URL.revokeObjectURL(u);res(o)};im.onerror=rej;im.src=u});
+const pick=()=>new Promise(r=>{const i=document.createElement('input');i.type='file';i.accept='image/*';i.onchange=()=>r(i.files[0]);i.click()});
+
+// auth
+EM.forEach(e=>{const b=document.createElement('button');b.textContent=e;b.onclick=()=>{av=e;$('#avp').textContent=e};$('#ems').append(b)});
+$('#avph').onclick=async()=>{const f=await pick();if(f){av=await comp(f,72,8);$('#avp').innerHTML=avh(av)}};
+const uid=localStorage.srUid||(localStorage.srUid=Math.random().toString(36).slice(2,12));
+const rooms=()=>JSON.parse(localStorage.srRooms||'{}');
+const qr=(new URLSearchParams(location.search).get('room')||'').toUpperCase().replace(/[^A-Z0-9-]/g,'');if(qr)$('#code').value=qr;
+const lr=rooms()[localStorage.srLast];if(lr){$('#nick').value=lr.nick;av=lr.av;$('#avp').innerHTML=avh(av)}
+function renderRL(){const r=rooms(),k=Object.keys(r);$('#rl').classList.toggle('hide',!k.length);
+  $('#rl').innerHTML=k.length?'<p class="mt">Мои комнаты</p>'+k.map(c=>`<button class="btn s rr" data-r="${esc(c)}"><span class="av">${avh(r[c].av)}</span>${esc(c)} · ${esc(r[c].nick)}</button>`).join(''):''}
+renderRL();
+$('#rl').onclick=e=>{const b=e.target.closest('.rr');if(b){const c=b.dataset.r;ready.then(()=>enter({room:c,...rooms()[c]})).catch(()=>{})}};
+const auto=qr||localStorage.srLast;if(auto&&rooms()[auto])ready.then(()=>enter({room:auto,...rooms()[auto]})).catch(()=>{});
+$('#bc').onclick=()=>go(1);$('#bj').onclick=()=>go(0);
+async function go(create){
+  const er=m=>$('#err').textContent=m;er('');
+  const nick=$('#nick').value.trim().slice(0,20),pin=$('#pin').value.trim();let code=$('#code').value.toUpperCase().replace(/[^A-Z0-9-]/g,'');
+  if(!nick)return er('Введите ник');
+  try{await ready}catch{return er('Сначала настройте databaseURL (см. подсказку выше).')}
+  const mref=c=>F.ref(db,`rooms/${c}/meta`);
+  try{
+    if(create){do{code=['LOVE','HUGS','STAR','MOON','KISS','ROSE'][Math.random()*6|0]+'-'+(1000+Math.random()*9000|0)}while((await TO(F.get(mref(code)))).exists());
+      await TO(F.set(mref(code),{pin:pin?await sha(code+':'+pin):null,ts:Date.now()}))}
+    else{if(code.length<3)return er('Введите код комнаты');const m=(await TO(F.get(mref(code)))).val();
+      if(!m)return er('Комната не найдена');if(m.pin&&m.pin!==await sha(code+':'+pin))return er('Неверный PIN')}
+  }catch(e){return er('Ошибка Firebase: '+(e.code||e.message)+'. Проверьте databaseURL и Rules.')}
+  enter({room:code,uid,nick,av},create);
+}
+function enter(s,created){
+  room=s.room;me={...s,uid};const rs=rooms();rs[s.room]={nick:s.nick,av:s.av};localStorage.srRooms=JSON.stringify(rs);localStorage.srLast=s.room;
+  $('#auth').classList.add('hide');$('#app').classList.remove('hide');start();if(created)share();
+}
+async function leave(forget){try{await F.remove(F.ref(db,`rooms/${room}/presence/${me.uid}`))}catch{}if(forget){const r=rooms();delete r[room];localStorage.srRooms=JSON.stringify(r)}localStorage.srLast='';location.replace(location.pathname)}
+
+// modal helpers
+const modal=h=>{$('#md').innerHTML=`<div class="mb g">${h}</div>`;$('#md').classList.remove('hide')},closeM=()=>$('#md').classList.add('hide');
+$('#md').onclick=e=>{if(e.target.id=='md')closeM()};
+const dk=t=>{const x=new Date(t);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};
+let days={},marked='',streak={n:0};
+const mark=()=>{const k=dk(Date.now());if(marked==k)return;marked=k;F.set(F.ref(db,`rooms/${room}/days/${k}/${me.uid}`),true).catch(()=>marked='')};
+const cntD=t=>Object.keys(days[dk(t)]||{}).length;
+function flame(){
+  let d=new Date().setHours(12,0,0,0),today=cntD(d)>1,n=0;if(!today)d-=864e5;
+  while(cntD(d)>1){n++;d-=864e5}
+  streak={n,today};const f=$('#fl');$('#fn').textContent=n||'';f.classList.toggle('on',n>0);f.classList.toggle('wait',n>0&&!today);
+}
+$('#fl').onclick=()=>{const t=days[dk(Date.now())]||{};toast(streak.today?`🔥 Огонёк горит ${streak.n} дн. Вы оба на связи сегодня`:t[me.uid]?'Вы уже на связи сегодня. Ждём партнёра 🔥':streak.n?`🔥 ${streak.n} дн. Напишите что-нибудь, чтобы огонёк не потух`:'Напишите друг другу в один день, чтобы зажечь огонёк 🔥')};
+const put=(p,o)=>mark()||F.push(F.ref(db,`rooms/${room}/${p}`),JSON.parse(JSON.stringify({uid:me.uid,nick:me.nick,av:me.av,ts:Date.now(),...o}))).catch(e=>toast('Ошибка отправки: '+(e.code||e.message)));
+function share(){
+  const l=location.origin+location.pathname+'?room='+room,cp=t=>navigator.clipboard.writeText(t).then(()=>toast('Скопировано ✓'),()=>prompt('Скопируйте:',t));
+  modal(`<h3>Пригласить в комнату</h3><div class="code">${esc(room)}</div><div class="row"><button class="btn" id="c1">Копировать код</button><button class="btn s" id="c2">Копировать ссылку</button></div>`);
+  $('#c1').onclick=()=>cp(room);$('#c2').onclick=()=>cp(l);
+}
+$('#sh').onclick=()=>{
+  modal(`<h3>Комната ${esc(room)}</h3><button class="btn" id="m1">🔗 Пригласить</button><button class="btn s" id="m2">↩️ Сменить комнату</button><button class="btn s" id="m3">🚪 Покинуть комнату</button>`);
+  $('#m1').onclick=share;$('#m2').onclick=()=>leave(0);$('#m3').onclick=()=>confirm('Покинуть комнату «'+room+'»? Она пропадёт из вашего списка.')&&leave(1);
+};
+
+// subscriptions
+function start(){
+  const {ref,onValue,onChildAdded,onChildChanged,query,limitToLast,set,onDisconnect}=F,R=p=>ref(db,`rooms/${room}/${p}`);
+  const stat=()=>$('#st').innerHTML=conn?`<i class="dot on"></i>${pn} в сети`:'<i class="dot"></i>нет связи';
+  onValue(ref(db,'.info/connected'),s=>{conn=s.val();stat();if(conn){const p=R('presence/'+me.uid);onDisconnect(p).remove();set(p,{n:me.nick})}});
+  setTimeout(()=>{if(!conn)toast('Нет соединения с Firebase. Проверьте databaseURL и Rules.')},8000);
+  onValue(R('presence'),s=>{pn=s.size;stat()});
+  onValue(R('days'),s=>{days=s.val()||{};flame()});
+  onChildAdded(query(R('stories'),limitToLast(60)),s=>{stories[s.key]=s.val();rSt()});
+  onValue(R('likes'),s=>{likes=s.val()||{};$$('.card').forEach(c=>upd(c.dataset.id))});
+  onValue(R('comments'),s=>{coms=s.val()||{};$$('.card').forEach(c=>upd(c.dataset.id))});
+  onChildAdded(query(R('posts'),limitToLast(50)),s=>addPost(s.key,s.val()));
+  const cq=query(R('chat'),limitToLast(200));
+  onChildAdded(cq,s=>addMsg(s.key,s.val()));onChildChanged(cq,s=>addMsg(s.key,s.val()));
+}
+
+// tabs
+const badge=()=>$('#ub').textContent=unread||'';
+function tabTo(t){tab=t;$('#vf').classList.toggle('hide',t!='feed');$('#vc').classList.toggle('hide',t!='chat');$('#nf').classList.toggle('on',t=='feed');$('#nc').classList.toggle('on',t=='chat');if(t=='chat'){unread=0;badge();const b=$('#ms');b.scrollTop=b.scrollHeight}}
+$('#nf').onclick=()=>tabTo('feed');$('#nc').onclick=()=>tabTo('chat');$('#np').onclick=()=>newPost();
+
+// posts
+function addPost(id,p){
+  if($('#p_'+id))return;
+  const d=document.createElement('article');d.className='card g';d.id='p_'+id;d.dataset.id=id;
+  d.innerHTML=`<div class="ph"><span class="av">${avh(p.av)}</span><b>${esc(p.nick)}</b><time>${ago(p.ts)}</time></div>${okImg(p.img)?`<img class="pi" src="${okImg(p.img)}" alt="">`:''}${p.cap?`<p class="cap">${esc(p.cap)}</p>`:''}<div class="act"><button class="lk"><span>🤍</span><span>0</span></button><span>💬 <span class="cc">0</span></span></div><div class="cm"></div><form class="cf"><input placeholder="Комментарий…" maxlength="300"><button>➤</button></form>`;
+  $('#fd').prepend(d);$('#fe').classList.add('hide');upd(id);
+}
+function upd(id){
+  const c=$('#p_'+id);if(!c)return;const l=likes[id]||{},b=c.querySelector('.lk'),cs=Object.values(coms[id]||{}).sort((a,b)=>a.ts-b.ts);
+  b.classList.toggle('on',!!l[me.uid]);b.children[0].textContent=l[me.uid]?'❤️':'🤍';b.children[1].textContent=Object.keys(l).length;
+  c.querySelector('.cm').innerHTML=cs.map(x=>`<p><b>${esc(x.nick)}</b> ${esc(x.t)}</p>`).join('');c.querySelector('.cc').textContent=cs.length;
+}
+$('#fd').onclick=e=>{const b=e.target.closest('.lk');if(!b)return;const id=b.closest('.card').dataset.id,h=b.children[0];h.classList.remove('pop');void h.offsetWidth;h.classList.add('pop');mark();
+  F.set(F.ref(db,`rooms/${room}/likes/${id}/${me.uid}`),likes[id]?.[me.uid]?null:true).catch(er=>toast(er.code))};
+$('#fd').onsubmit=e=>{e.preventDefault();const i=e.target.querySelector('input'),t=i.value.trim();if(!t)return;i.value='';put('comments/'+e.target.closest('.card').dataset.id,{t})};
+function newPost(){
+  let im='';modal(`<h3>Новый пост</h3><button class="btn s" id="pp">📷 Выбрать фото</button><img id="pv" class="pi hide" alt=""><textarea id="pc" rows="3" maxlength="500" placeholder="Подпись…"></textarea><button class="btn" id="pg">Опубликовать</button>`);
+  $('#pp').onclick=async()=>{const f=await pick();if(f){im=await comp(f,1280,280);$('#pv').src=im;$('#pv').classList.remove('hide')}};
+  $('#pg').onclick=async()=>{const cap=$('#pc').value.trim();if(!im&&!cap)return;await put('posts',{img:im||undefined,cap:cap||undefined});closeM()};
+}
+
+// stories
+function groups(){
+  const cut=Date.now()-864e5,m={};
+  Object.entries(stories).forEach(([id,s])=>{if(s.ts>cut)(m[s.uid]=m[s.uid]||{uid:s.uid,nick:s.nick,av:s.av,items:[]}).items.push({...s,id})});
+  return Object.values(m).map(g=>(g.items.sort((a,b)=>a.ts-b.ts),g)).sort((a,b)=>b.items.at(-1).ts-a.items.at(-1).ts);
+}
+function rSt(){
+  VG=groups();
+  $('#sb').innerHTML=`<div class="sc" id="ad"><div class="ring add">＋</div><span>История</span></div>`+VG.map((g,i)=>`<div class="sc" data-i="${i}"><div class="ring ${g.items.every(x=>seen.has(x.id))?'sn':''}"><span class="av">${avh(g.av)}</span></div><span>${esc(g.nick)}</span></div>`).join('');
+}
+setInterval(()=>{if(db&&!$('#sv').classList.contains('hide'))return;if(db)rSt()},60000);
+$('#sb').onclick=e=>{if(e.target.closest('#ad'))return newStory();const s=e.target.closest('.sc');if(s)openS(+s.dataset.i)};
+function newStory(){
+  let g=0;modal(`<h3>Новая история</h3><button class="btn s" id="sp">📷 Фото</button><div id="tc" class="tcard" style="background:${GR[0]}"><textarea id="stx" rows="3" maxlength="120" placeholder="Напишите что-нибудь…"></textarea></div><div class="row"><button class="btn s" id="sg">🎨 Цвет</button><button class="btn" id="s2">Опубликовать</button></div>`);
+  $('#sp').onclick=async()=>{const f=await pick();if(f){await put('stories',{img:await comp(f,1080,250)});closeM()}};
+  $('#sg').onclick=()=>{g=(g+1)%GR.length;$('#tc').style.background=GR[g]};
+  $('#s2').onclick=async()=>{const t=$('#stx').value.trim();if(!t)return;await put('stories',{text:t,g});closeM()};
+}
+function openS(i){VG=groups();vg=i;vs=0;$('#sv').classList.remove('hide');showS()}
+function closeS(){clearTimeout(tm);$('#sv').classList.add('hide');$('#sv').innerHTML='';rSt()}
+const nextS=()=>{vs++;if(vs>=VG[vg].items.length){vg++;vs=0}showS()};
+const prevS=()=>{if(vs>0)vs--;else if(vg>0){vg--;vs=VG[vg].items.length-1}showS()};
+function showS(){
+  clearTimeout(tm);const g=VG[vg];if(!g)return closeS();const s=g.items[vs];
+  seen.add(s.id);localStorage.srSeen=JSON.stringify([...seen].slice(-300));
+  $('#sv').innerHTML=`<div class="sbar">${g.items.map((x,j)=>`<i><b class="${j<vs?'f':j==vs?'a':''}"></b></i>`).join('')}</div><div class="sh"><span class="av">${avh(g.av)}</span><b>${esc(g.nick)}</b><small>${ago(s.ts)}</small><button class="ic" id="sx">✕</button></div><div class="sbody" style="${s.text?`background:${GR[s.g|0]||GR[0]}`:''}">${okImg(s.img)?`<img src="${okImg(s.img)}" alt="">`:`<p>${esc(s.text)}</p>`}</div><div class="sz"><i data-p="1"></i><i data-n="1"></i></div><div class="sr">${RE.map(e=>`<button>${e}</button>`).join('')}</div>`;
+  tm=setTimeout(nextS,5000);
+}
+$('#sv').onclick=e=>{const t=e.target;if(t.closest('#sx'))return closeS();if(t.dataset.p)return prevS();if(t.dataset.n)return nextS();
+  const b=t.closest('.sr button');if(b){put('chat',{text:`${b.textContent} на историю «${VG[vg].nick}»`});toast('Реакция улетела в чат')}};
+
+// chat
+function addMsg(id,m){
+  let e=$('#m_'+id);const mine=m.uid===me.uid,cnt={};mr[id]=m.r?.[me.uid];
+  Object.values(m.r||{}).forEach(x=>cnt[x]=(cnt[x]||0)+1);
+  if(!e){
+    e=document.createElement('div');e.id='m_'+id;e.dataset.id=id;e.className='mg'+(mine?' me':'');
+    e.innerHTML=`${mine?'':`<span class="av">${avh(m.av)}</span>`}<div class="bb">${mine?'':`<small><b>${esc(m.nick)}</b></small>`}${okImg(m.img)?`<img src="${okImg(m.img)}" alt="">`:''}${m.text?`<div>${esc(m.text)}</div>`:''}<small>${hm(m.ts)}</small><div class="rc"></div><div class="rp hide">${RE.concat('👍').map(x=>`<button>${x}</button>`).join('')}</div></div>`;
+    const box=$('#ms'),near=box.scrollHeight-box.scrollTop-box.clientHeight<140;box.append(e);
+    if(near||mine){box.scrollTop=box.scrollHeight;setTimeout(()=>box.scrollTop=box.scrollHeight,350)}
+    if(!mine&&m.ts>t0&&tab!='chat'){unread++;badge()}
+  }
+  e.querySelector('.rc').innerHTML=Object.entries(cnt).map(([k,v])=>`<span class="ch">${esc(k)}${v>1?v:''}</span>`).join('');
+}
+$('#ms').onclick=e=>{const g=e.target.closest('.mg');if(!g)return;const id=g.dataset.id,b=e.target.closest('.rp button');
+  if(b)F.set(F.ref(db,`rooms/${room}/chat/${id}/r/${me.uid}`),mr[id]===b.textContent?null:b.textContent).catch(er=>toast(er.code));
+  g.querySelector('.rp').classList.toggle('hide')};
+const sendT=()=>{const t=$('#ci').value.trim();if(!t)return;$('#ci').value='';put('chat',{text:t})};
+$('#cs').onclick=sendT;$('#ci').onkeydown=e=>{if(e.key=='Enter')sendT()};
+$('#cp').onclick=async()=>{const f=await pick();if(f)put('chat',{img:await comp(f,1024,200)})};
+</script>
+</body>
+</html>
